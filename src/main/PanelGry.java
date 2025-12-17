@@ -90,6 +90,8 @@ public class PanelGry extends JPanel implements KeyListener,MouseListener,MouseM
 		ksztalt[1]=new Klocek(new int[][]{
 			{1,1,1},
 			{0,1,0},
+
+
 			
 		},kostki.getSubimage(wielkoscKostki, 0, wielkoscKostki, wielkoscKostki),this,2);
 		
