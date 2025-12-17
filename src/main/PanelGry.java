@@ -82,12 +82,7 @@ public class PanelGry extends JPanel implements KeyListener,MouseListener,MouseM
 		muzyka2 = LadowaniePlikow.zaladujDzwiek("/music2.wav");
 		muzyka3 = LadowaniePlikow.zaladujDzwiek("/music3.wav");
 		muzyka2.loop(Clip.LOOP_CONTINUOUSLY);
-		
-		
-		
-		
-		
-		
+
 		ksztalt[0]=new Klocek(new int[][]{
 				{1,1,1,1}
 		},kostki.getSubimage(0, 0, wielkoscKostki, wielkoscKostki),this,1);
